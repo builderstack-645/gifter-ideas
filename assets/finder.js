@@ -48,6 +48,11 @@ function recommend(){
  const reason=document.createElement('p');reason.textContent='Fits '+relationshipLabel[vals.relationship]+' in '+timeLabel[time]+' '+budgetLabel[budget]+(style===vals.style?'. It matches your preferred gesture.':'. It is a practical alternative within your chosen time and budget.')+(vals.occasion==='anniversary'&&vals.relationship!=='partner'?' If celebrating another couple, adapt the note around their relationship.':'');
  const link=document.createElement('a');link.href='./guides/'+slug+'.html#'+anchor;link.className='arrow';link.textContent='Read the step-by-step idea →';
  result.append(badge,strong,reason,link);
+ // A secondary option only for a story-based birthday or anniversary recommendation.
+ // Ranking and main free guide link are unchanged.
+ if((slug==='birthday-gift-ideas'&&anchor==='memory-letter')||(slug==='anniversary-gift-ideas'&&['timeline','gratitude'].includes(anchor))){
+  const related=document.createElement('a');related.href='./guides/'+slug+'.html#personalised-storybook';related.className='finder-related';related.textContent='Explore a personalised '+(slug==='birthday-gift-ideas'?'birthday':'anniversary')+' storybook (paid external options) →';result.append(related);
+ }
 }
 byId('find').disabled=false;byId('reset').disabled=false;byId('draw').disabled=false;
 byId('find').addEventListener('click',recommend);
