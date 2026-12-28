@@ -1,0 +1,12 @@
+# Gifter Ideas
+
+> Free, practical editorial gift guides. No online shop or personal data collection.
+
+## Guides
+- [Birthday gift ideas that feel personal](https://builderstack-645.github.io/gifter-ideas/guides/birthday-gift-ideas.html): Six thoughtful birthday surprise ideas, from memory notes to a shared experience, with choices for different budgets and time limits.
+- [Anniversary gift ideas for a story you share](https://builderstack-645.github.io/gifter-ideas/guides/anniversary-gift-ideas.html): Meaningful anniversary gifts for partners: build a memory timeline, a future date jar, a small celebration, or a private message.
+- [Long-distance gifts you can share from anywhere](https://builderstack-645.github.io/gifter-ideas/guides/long-distance-gift-ideas.html): Ideas for thoughtful long-distance gifts that work across time zones, including a shared ritual, voice note and asynchronous memory exchange.
+- [Last-minute gift ideas you can finish today](https://builderstack-645.github.io/gifter-ideas/guides/last-minute-gift-ideas.html): Choose a meaningful same-day gift with practical steps for 10, 30 or 60 minutes, without pretending a delivery or purchase is guaranteed.
+
+- [Gift finder](https://builderstack-645.github.io/gifter-ideas/#finder): Local occasion, time and gesture selector.
+- [Privacy](https://builderstack-645.github.io/gifter-ideas/privacy.html)
