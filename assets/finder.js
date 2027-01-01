@@ -50,8 +50,8 @@ function recommend(){
  result.append(badge,strong,reason,link);
  // A secondary option only for a story-based birthday or anniversary recommendation.
  // Ranking and main free guide link are unchanged.
- if((slug==='birthday-gift-ideas'&&anchor==='memory-letter')||(slug==='anniversary-gift-ideas'&&['timeline','gratitude'].includes(anchor))){
-  const related=document.createElement('a');related.href='./guides/'+slug+'.html#personalised-storybook';related.className='finder-related';related.textContent='Explore a personalised '+(slug==='birthday-gift-ideas'?'birthday':'anniversary')+' storybook (paid external options) →';result.append(related);
+ if(vals.budget==='flex'&&vals.time==='long'&&((slug==='birthday-gift-ideas'&&anchor==='memory-letter')||(slug==='anniversary-gift-ideas'&&['timeline','gratitude'].includes(anchor)))){
+  const related=document.createElement('a');related.href='./guides/'+slug+'.html#personalised-storybook';related.className='finder-related';related.textContent='Explore a personalised '+(slug==='birthday-gift-ideas'?'birthday':'anniversary')+' storybook (paid; only if you can allow several days; check delivery at listing) →';result.append(related);
  }
 }
 byId('find').disabled=false;byId('reset').disabled=false;byId('draw').disabled=false;
